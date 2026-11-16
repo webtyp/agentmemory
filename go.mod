@@ -27,7 +27,7 @@ require (
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.8 // indirect
 	webtyp.com/fetch v0.1.30 // indirect
-	webtyp.com/filepath v0.1.0 // indirect
+	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/mcp v0.3.28 // indirect
 	webtyp.com/router v0.5.0 // indirect
