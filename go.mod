@@ -6,13 +6,13 @@ require (
 	webtyp.com/agent v1.1.15
 	webtyp.com/agentcontext v0.3.3
 	webtyp.com/context v0.0.23
-	webtyp.com/ddl v0.0.49
+	webtyp.com/ddl v0.0.59
 	webtyp.com/embed v0.4.0
-	webtyp.com/fmt v1.0.2
+	webtyp.com/fmt v1.0.3
 	webtyp.com/llm v0.2.0
-	webtyp.com/model v0.2.23
+	webtyp.com/model v0.2.24
 	webtyp.com/orm v0.12.37
-	webtyp.com/storage v0.2.3
+	webtyp.com/storage v0.2.8
 	webtyp.com/time v0.6.4
 	webtyp.com/unixid v0.3.1
 	webtyp.com/vector v0.1.1
