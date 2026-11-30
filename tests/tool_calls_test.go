@@ -7,20 +7,12 @@ import (
 	"webtyp.com/agentcontext"
 	"webtyp.com/agentmemory"
 	"webtyp.com/context"
-	"webtyp.com/ddl"
 	"webtyp.com/embed"
 	"webtyp.com/llm"
-	"webtyp.com/model"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"
 	"webtyp.com/unixid"
 )
-
-type mockCompiler struct{}
-
-func (m *mockCompiler) CompileDDL(s ddl.Stmt, _ model.Model) (string, []any, error) {
-	return s.Table + "_compiled", nil, nil
-}
 
 func TestToolCalls_RoundTrip(t *testing.T) {
 	ctx := context.Background()

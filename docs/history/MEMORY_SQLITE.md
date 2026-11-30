@@ -16,9 +16,9 @@
 
 ---
 
-# Advanced Agent Memory Architecture: SQLite & Hybrid Retrieval in tinywasm/agent
+# Advanced Agent Memory Architecture: SQLite & Hybrid Retrieval in webtyp/agent
 
-This document defines the unified memory architecture for the `tinywasm/agent` system. It moves beyond traditional RAG (Retrieval-Augmented Generation) by leveraging **SQLite** as the single, consistent storage engine for both Backend (Go) and Frontend (WASM) environments. This approach ensures isomorphic data handling, structured persistence, and high-performance hybrid retrieval.
+This document defines the unified memory architecture for the `webtyp/agent` system. It moves beyond traditional RAG (Retrieval-Augmented Generation) by leveraging **SQLite** as the single, consistent storage engine for both Backend (Go) and Frontend (WASM) environments. This approach ensures isomorphic data handling, structured persistence, and high-performance hybrid retrieval.
 
 ## 1. Architectural Philosophy: Why SQLite?
 
@@ -101,7 +101,7 @@ ORDER BY score DESC;
 
 ## 4. Frontend Specifics (v2 WASM Target)
 
-In the `tinywasm` environment, the agent compiles to WASM via TinyGo and runs in the browser. The isomorphic property holds because the same Go `MemoryStore` interface and SQL schema are used — only the compilation target changes.
+In the `webtyp` environment, the agent compiles to WASM via TinyGo and runs in the browser. The isomorphic property holds because the same Go `MemoryStore` interface and SQL schema are used — only the compilation target changes.
 
 *   **Driver:** Same Go SQLite client compiled to WASM via TinyGo.
 *   **Extension:** `sqlite-vec` provides a WASM compilation of the extension. The same `vec0` virtual table API works identically in both environments.
