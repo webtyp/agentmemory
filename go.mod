@@ -3,7 +3,7 @@ module webtyp.com/agentmemory
 go 1.26.8
 
 require (
-	webtyp.com/agent v1.1.15
+	webtyp.com/agent v1.1.27
 	webtyp.com/agentcontext v0.3.6
 	webtyp.com/context v0.0.23
 	webtyp.com/ddl v0.0.59
