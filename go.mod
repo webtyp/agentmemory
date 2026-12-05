@@ -13,7 +13,7 @@ require (
 	webtyp.com/model v0.2.26
 	webtyp.com/orm v0.12.45
 	webtyp.com/storage v0.2.8
-	webtyp.com/time v0.6.7
+	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.1
 	webtyp.com/vector v0.1.1
 	webtyp.com/vectordb v0.2.24
