@@ -6,7 +6,7 @@ require (
 	webtyp.com/agent v1.1.27
 	webtyp.com/agentcontext v0.3.6
 	webtyp.com/context v0.0.25
-	webtyp.com/ddl v0.0.59
+	webtyp.com/ddl v0.0.62
 	webtyp.com/embed v0.4.2
 	webtyp.com/fmt v1.0.5
 	webtyp.com/llm v0.2.6
