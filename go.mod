@@ -29,7 +29,7 @@ require (
 	webtyp.com/fetch v0.1.34 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
-	webtyp.com/filetype v0.1.3 // indirect
+	webtyp.com/filetype v0.1.4 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/mcp v0.3.45 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
