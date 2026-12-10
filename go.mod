@@ -23,7 +23,7 @@ require (
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/crud v0.0.42 // indirect
-	webtyp.com/definitioncheck v0.0.14 // indirect
+	webtyp.com/definitioncheck v0.0.16 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.17 // indirect
 	webtyp.com/fetch v0.1.34 // indirect
