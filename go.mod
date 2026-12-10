@@ -11,7 +11,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/llm v0.2.6
 	webtyp.com/model v0.2.33
-	webtyp.com/orm v0.12.45
+	webtyp.com/orm v0.12.66
 	webtyp.com/storage v0.2.9
 	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.6
