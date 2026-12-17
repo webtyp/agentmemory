@@ -33,6 +33,6 @@ require (
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/mcp v0.3.54 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/router v0.5.25 // indirect
+	webtyp.com/router v0.5.26 // indirect
 	webtyp.com/securityevent v0.0.10 // indirect
 )
