@@ -6,23 +6,23 @@ require (
 	webtyp.com/agent v1.1.49
 	webtyp.com/agentcontext v0.3.8
 	webtyp.com/context v0.0.25
-	webtyp.com/ddl v0.0.67
+	webtyp.com/ddl v0.0.68
 	webtyp.com/embed v0.4.2
 	webtyp.com/fmt v1.0.5
 	webtyp.com/llm v0.2.7
 	webtyp.com/model v0.2.36
 	webtyp.com/orm v0.12.77
-	webtyp.com/storage v0.2.15
+	webtyp.com/storage v0.2.16
 	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.7
 	webtyp.com/vector v0.1.3
-	webtyp.com/vectordb v0.2.38
+	webtyp.com/vectordb v0.2.39
 )
 
 require (
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/crud v0.0.54 // indirect
+	webtyp.com/crud v0.0.55 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
