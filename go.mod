@@ -11,7 +11,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/llm v0.2.7
 	webtyp.com/model v0.2.38
-	webtyp.com/orm v0.12.83
+	webtyp.com/orm v0.12.84
 	webtyp.com/storage v0.2.17
 	webtyp.com/time v0.6.10
 	webtyp.com/unixid v0.3.9
@@ -22,7 +22,7 @@ require (
 require (
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/crud v0.0.60 // indirect
+	webtyp.com/crud v0.0.61 // indirect
 	webtyp.com/definitioncheck v0.0.20 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.24 // indirect
