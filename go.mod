@@ -3,7 +3,7 @@ module webtyp.com/agentmemory
 go 1.26.8
 
 require (
-	webtyp.com/agent v1.1.52
+	webtyp.com/agent v1.1.53
 	webtyp.com/agentcontext v0.3.10
 	webtyp.com/context v0.0.25
 	webtyp.com/ddl v0.0.70
@@ -32,7 +32,7 @@ require (
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/mcp v0.3.61 // indirect
+	webtyp.com/mcp v0.3.62 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/router v0.5.32 // indirect
 	webtyp.com/securityevent v0.0.16 // indirect
