@@ -3,8 +3,8 @@ module webtyp.com/agentmemory
 go 1.26.8
 
 require (
-	webtyp.com/agent v1.1.55
-	webtyp.com/agentcontext v0.3.10
+	webtyp.com/agent v1.1.56
+	webtyp.com/agentcontext v0.3.11
 	webtyp.com/context v0.0.26
 	webtyp.com/ddl v0.0.72
 	webtyp.com/embed v0.4.3
@@ -15,8 +15,8 @@ require (
 	webtyp.com/storage v0.3.2
 	webtyp.com/time v0.7.3
 	webtyp.com/unixid v0.3.12
-	webtyp.com/vector v0.1.3
-	webtyp.com/vectordb v0.2.49
+	webtyp.com/vector v0.1.4
+	webtyp.com/vectordb v0.2.50
 )
 
 require (
