@@ -16,7 +16,7 @@ require (
 	webtyp.com/time v0.6.10
 	webtyp.com/unixid v0.3.9
 	webtyp.com/vector v0.1.3
-	webtyp.com/vectordb v0.2.44
+	webtyp.com/vectordb v0.2.45
 )
 
 require (
